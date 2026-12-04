@@ -1,0 +1,73 @@
+{
+  "name": "@trackwire/capacitor",
+  "version": "0.1.0",
+  "description": "Capacitor integration for @trackwire/core: an App Tracking Transparency consent gate and the app platform as a shared parameter.",
+  "license": "MIT",
+  "type": "module",
+  "packageManager": "npm@11.20.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/trackwire/capacitor.git"
+  },
+  "homepage": "https://github.com/trackwire/capacitor#readme",
+  "bugs": "https://github.com/trackwire/capacitor/issues",
+  "keywords": ["analytics", "tracking", "consent", "capacitor", "ios", "app-tracking-transparency", "nuxt"],
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.mts",
+      "default": "./dist/index.mjs"
+    },
+    "./nuxt": {
+      "types": "./dist/nuxt.d.mts",
+      "default": "./dist/nuxt.mjs"
+    }
+  },
+  "main": "./dist/index.mjs",
+  "types": "./dist/index.d.mts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "unbuild",
+    "prepack": "unbuild",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "changeset": "changeset"
+  },
+  "peerDependencies": {
+    "@capacitor/core": "^8.0.0",
+    "@capgo/capacitor-app-tracking-transparency": "^8.0.0",
+    "@nuxt/kit": "^4.7.0",
+    "@trackwire/core": "^0.2.0",
+    "@trackwire/nuxt": "^0.2.1"
+  },
+  "peerDependenciesMeta": {
+    "@capgo/capacitor-app-tracking-transparency": {
+      "optional": true
+    },
+    "@nuxt/kit": {
+      "optional": true
+    },
+    "@trackwire/nuxt": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@capacitor/core": "^8.6.3",
+    "@changesets/cli": "^3.1.0",
+    "@nuxt/eslint-config": "^1.17.0",
+    "@nuxt/kit": "^4.7.1",
+    "@nuxt/schema": "^4.7.1",
+    "@trackwire/core": "^0.2.0",
+    "@trackwire/nuxt": "^0.2.1",
+    "esbuild": "^0.28.0",
+    "eslint": "^10.16.0",
+    "happy-dom": "^21.0.4",
+    "typescript": "^5.9.3",
+    "unbuild": "^3.6.1",
+    "vitest": "^5.1.2"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
