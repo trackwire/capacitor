@@ -1,6 +1,6 @@
 {
   "name": "@trackwire/capacitor",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Capacitor integration for @trackwire/core: an App Tracking Transparency consent gate and the app platform as a shared parameter.",
   "license": "MIT",
   "type": "module",
